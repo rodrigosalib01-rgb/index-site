@@ -1,0 +1,99 @@
+<!doctype html><html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gestão Moderna — IndeX</title>
+<meta name="description" content="Curso ao vivo: gestão orientada a dados, performance, liderança e tomada de decisão com foco em resultado."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"/></head><body>
+
+<header class="nav"><div class="container nav-inner">
+<a class="brand" href="index.html" aria-label="IndeX"><span class="logo-dot"></span><span>IndeX</span></a>
+<nav class="menu" aria-label="Menu principal">
+<a href="index.html">Início</a><a href="cursos.html">Cursos</a><a href="mentorias.html">Mentorias</a>
+<a href="masterclass.html">Masterclass</a><a href="podcast.html">Podcast</a><a href="quem-somos.html">Quem Somos</a><a href="contato.html">Contato</a>
+</nav>
+<div class="cta-top"><a class="btn primary small" data-wa="Tenho interesse no curso Gestão Moderna. Quero datas e inscrição.">Quero datas</a></div>
+</div></header>
+
+<section class="hero"><div class="container hero-grid">
+<div class="fade">
+<div class="kicker">Curso ao vivo • Gestão • Dados</div>
+<h1 class="h1">Gestão Moderna</h1>
+<p class="p lead">Gestão que manda no processo — <strong>não o processo mandando em você</strong>.</p>
+<div class="price">R$ 8.950,00</div>
+<div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px">
+<a class="btn primary" data-wa="Tenho interesse no curso Gestão Moderna. Quero datas e inscrição.">Quero datas e inscrição no WhatsApp</a>
+<a class="btn" href="cursos.html">Voltar para Cursos</a>
+</div>
+<div class="badges"><span class="badge">Ao vivo com professores</span><span class="badge">Datas divulgadas no site</span></div>
+</div>
+
+<aside class="panel glow fade"><div class="kicker">Formato</div><div class="hr"></div>
+<ul class="list">
+<li>Ao vivo com professores</li><li>Carga horária: X horas (placeholder)</li><li>Materiais: templates + guias (placeholder)</li>
+<li>Certificado: sim (placeholder)</li><li>Turmas e datas: Datas divulgadas no site</li>
+</ul></aside>
+</div></section>
+
+<section class="section compact"><div class="container">
+<div class="grid">
+<div class="col-6 card fade"><h3>Para quem é</h3>
+<ul class="list">
+<li>Lideranças que precisam elevar performance com rotina e dados.</li>
+<li>Quem quer sair do “apagar incêndio” e entrar em controle e previsibilidade.</li>
+<li>Gestores que querem padrão de decisão e execução no time.</li>
+</ul></div>
+
+<div class="col-6 card fade"><h3>O que você vai aprender</h3>
+<ul class="list">
+<li>Rotina de gestão que gera execução.</li>
+<li>Indicadores essenciais (o mínimo que decide o máximo).</li>
+<li>Priorizar por risco e impacto (Q/P/C).</li>
+<li>Autonomia com responsabilidade no time.</li>
+<li>Decisão baseada em dados (sem paralisia).</li>
+<li>Cultura de execução: ritmo + padrão.</li>
+<li>Resolver problemas com método (do sintoma à causa).</li>
+<li>Comunicação executiva: status que resolve.</li>
+<li>Sustentar ganhos e evitar recaída operacional.</li>
+<li>Templates e rituais (placeholder).</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="kicker">Benefícios</div><h2 class="h2">Mais controle. Menos desperdício invisível.</h2>
+<div class="grid" style="margin-top:14px">
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Clareza</h3><p>Decisão com prioridade real.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Execução</h3><p>Rotina que entrega.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Time</h3><p>Performance com padrão.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Resultado</h3><p>Menos variação e retrabalho.</p></div>
+</div>
+</div></section>
+
+<section class="section compact"><div class="container">
+<div class="panel soft fade">
+<div class="kicker">FAQ</div>
+<div class="grid" style="margin-top:10px">
+<div class="col-6 card"><h3>Preciso ser gestor?</h3><p>Ajuda principalmente gestores, mas é útil para lideranças técnicas.</p></div>
+<div class="col-6 card"><h3>É aplicável na rotina?</h3><p>Sim. O foco é rotina, padrão e decisão.</p></div>
+<div class="col-6 card"><h3>Tem material?</h3><p>Sim (placeholder).</p></div>
+<div class="col-6 card"><h3>Como recebo datas?</h3><p>Pelo WhatsApp (CTA).</p></div>
+<div class="col-12 card"><h3>Pode ser corporativo?</h3><p>Sim. Individual ou corporativo.</p></div>
+</div>
+<div class="hr"></div>
+<a class="btn primary block" data-wa="Tenho interesse no curso Gestão Moderna. Quero datas e inscrição.">Quero datas e inscrição no WhatsApp</a>
+</div>
+</div></section>
+
+<footer class="footer"><div class="container">
+<div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; align-items:center">
+<span class="small-muted">© <span id="year"></span> IndeX.</span>
+<span style="display:flex; gap:12px; flex-wrap:wrap">
+<a class="small-muted" href="termos.html">Termos</a><a class="small-muted" href="privacidade.html">Privacidade</a>
+</span>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+</div></footer>
+
+<script src="assets/app.js"></script>
+</body></html>

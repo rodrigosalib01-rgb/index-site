@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IndexTalk — Podcast IndeX</title>
+  <meta name="description" content="Conversas diretas sobre indústria, gestão, inovação, dados e IA aplicada — com foco em execução e resultado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav"><div class="container nav-inner">
+    <a class="brand" href="index.html"><span class="logo-dot"></span><span>IndeX</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="index.html">Início</a><a href="cursos.html">Cursos</a><a href="mentorias.html">Mentorias</a>
+      <a href="masterclass.html">Masterclass</a><a href="podcast.html">Podcast</a><a href="quem-somos.html">Quem Somos</a><a href="contato.html">Contato</a>
+    </nav>
+    <div class="cta-top">
+      <a class="btn primary small" href="#" aria-label="YouTube (placeholder)">YouTube</a>
+    </div>
+  </div></header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="kicker">Podcast</div>
+      <h1 class="h1">IndexTalk</h1>
+      <p class="p lead">Conversas diretas sobre indústria, gestão, inovação, dados e IA aplicada — com foco em execução e resultado.</p>
+
+      <div class="panel soft" style="margin-top:14px">
+        <p class="p"><strong>Disponível no YouTube e Spotify</strong> (links placeholder).</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+          <a class="btn primary" href="#" aria-label="Assinar no YouTube (placeholder)">Assinar no YouTube</a>
+          <a class="btn" href="#" aria-label="Ouvir no Spotify (placeholder)">Ouvir no Spotify</a>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:18px">
+        <div class="col-6 card fade">
+          <h3>Por que assistir</h3>
+          <ul class="list">
+            <li>Direto ao ponto: menos teoria, mais decisão e execução</li>
+            <li>Visão industrial + tecnologia aplicada</li>
+            <li>Ideias práticas para rotina de gestão e projetos</li>
+          </ul>
+        </div>
+        <div class="col-6 card fade">
+          <h3>Episódios em destaque (placeholder)</h3>
+          <div class="grid">
+            <div class="col-12 card" style="box-shadow:none; background:rgba(255,255,255,.02)">
+              <strong>Episódio 01 — Tema forte</strong>
+              <p class="p">Resumo curto (placeholder).</p>
+              <div class="meta"><a class="btn small primary" href="#">Ver episódio</a></div>
+            </div>
+            <div class="col-12 card" style="box-shadow:none; background:rgba(255,255,255,.02)">
+              <strong>Episódio 02 — Tema forte</strong>
+              <p class="p">Resumo curto (placeholder).</p>
+              <div class="meta"><a class="btn small primary" href="#">Ver episódio</a></div>
+            </div>
+            <div class="col-12 card" style="box-shadow:none; background:rgba(255,255,255,.02)">
+              <strong>Episódio 03 — Tema forte</strong>
+              <p class="p">Resumo curto (placeholder).</p>
+              <div class="meta"><a class="btn small primary" href="#">Ver episódio</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container">
+    <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; align-items:center">
+      <span class="small-muted">© <span id="year"></span> IndeX.</span>
+      <span style="display:flex; gap:12px; flex-wrap:wrap">
+        <a class="small-muted" href="termos.html">Termos</a><a class="small-muted" href="privacidade.html">Privacidade</a>
+      </span>
+    </div>
+    <script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+  </div></footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

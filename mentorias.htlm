@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mentorias — IndeX</title>
+  <meta name="description" content="Mentorias individuais: diagnóstico, plano de ação e acompanhamento com foco em execução e resultado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="logo-dot"></span><span>IndeX</span></a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a><a href="cursos.html">Cursos</a><a href="mentorias.html">Mentorias</a>
+        <a href="masterclass.html">Masterclass</a><a href="podcast.html">Podcast</a><a href="quem-somos.html">Quem Somos</a><a href="contato.html">Contato</a>
+      </nav>
+      <div class="cta-top">
+        <button class="btn primary small" data-open-modal>Agendar conversa</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="kicker">Mentorias IndeX</div>
+      <h1 class="h1">Mentoria individual para evolução real — com método e execução.</h1>
+      <p class="p lead">Diagnóstico rápido, plano de ação e acompanhamento. Horários agendados com seu mentor.</p>
+
+      <div class="panel soft" style="margin-top:14px">
+        <div class="grid">
+          <div class="col-3 card" style="grid-column:span 3"><h3>100% individual</h3><p>Sem turma, sem ruído. Foco total no seu caso.</p></div>
+          <div class="col-3 card" style="grid-column:span 3"><h3>Diagnóstico inicial</h3><p>Objetivo, restrições e prioridades reais.</p></div>
+          <div class="col-3 card" style="grid-column:span 3"><h3>Plano + acompanhamento</h3><p>Sem teoria infinita. Plano que vira rotina.</p></div>
+          <div class="col-3 card" style="grid-column:span 3"><h3>Agenda com o mentor</h3><p>Horários definidos e execução monitorada.</p></div>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+          <a class="btn primary" data-wa="Quero agendar uma conversa com a IndeX para entender a mentoria ideal para meu caso.">Falar no WhatsApp</a>
+          <button class="btn" data-open-modal>Agendar conversa</button>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:18px">
+        <div class="col-4 card fade">
+          <h3>Mentoria IA aplicada à indústria para gestores</h3>
+          <p>Aplicar IA na rotina, decisões e problemas complexos com método — sem hype.</p>
+          <div class="price">R$ 12.350,19</div>
+          <div class="meta">
+            <a class="btn small primary" data-wa="Tenho interesse na Mentoria IA aplicada à indústria para gestores. Quero agendar e saber detalhes.">Agendar / saber mais</a>
+            <button class="btn small" data-open-modal>Agendar conversa</button>
+          </div>
+        </div>
+
+        <div class="col-4 card fade">
+          <h3>Mentoria Carreira na indústria + resolução de problemas</h3>
+          <p>Posicionamento, método, resolução de problemas e crescimento profissional.</p>
+          <div class="price">R$ 7.357,79</div>
+          <div class="meta">
+            <a class="btn small primary" data-wa="Tenho interesse na Mentoria Carreira na indústria + resolução de problemas. Quero agendar e saber detalhes.">Agendar / saber mais</a>
+            <button class="btn small" data-open-modal>Agendar conversa</button>
+          </div>
+        </div>
+
+        <div class="col-4 card fade">
+          <h3>Mentoria Gestão de projetos ágil e resultados</h3>
+          <p>Governança, indicadores, execução semanal e resultado mensurável.</p>
+          <div class="price">R$ 6.857,59</div>
+          <div class="meta">
+            <a class="btn small primary" data-wa="Tenho interesse na Mentoria Gestão de projetos ágil e resultados. Quero agendar e saber detalhes.">Agendar / saber mais</a>
+            <button class="btn small" data-open-modal>Agendar conversa</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" data-modal role="dialog" aria-modal="true" aria-label="Agendar conversa">
+    <div class="modal">
+      <div class="modal-header">
+        <strong>Agendar conversa com a IndeX</strong>
+        <button class="btn small" data-close-modal aria-label="Fechar">Fechar</button>
+      </div>
+      <div class="modal-body">
+        <form data-modal-form>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" required placeholder="Seu nome" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="voce@empresa.com" />
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" required placeholder="(DDD) 00000-0000" />
+          </div>
+          <div class="field">
+            <label for="interesse">Interesse</label>
+            <select id="interesse" name="interesse" required>
+              <option value="Mentoria IA (Gestores)">Mentoria IA (Gestores)</option>
+              <option value="Mentoria Carreira + Problemas">Mentoria Carreira + Problemas</option>
+              <option value="Mentoria Projetos Ágeis">Mentoria Projetos Ágeis</option>
+            </select>
+          </div>
+          <button class="btn primary block" type="submit">Enviar e abrir WhatsApp</button>
+          <p class="small-muted" style="margin-top:10px">Ao enviar, o WhatsApp abrirá com seus dados formatados.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; align-items:center">
+        <span class="small-muted">© <span id="year"></span> IndeX.</span>
+        <span style="display:flex; gap:12px; flex-wrap:wrap">
+          <a class="small-muted" href="termos.html">Termos</a>
+          <a class="small-muted" href="privacidade.html">Privacidade</a>
+        </span>
+      </div>
+      <script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html><html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gestão Agile — IndeX</title>
+<meta name="description" content="Curso ao vivo: gestão ágil aplicada para tirar projeto do PPT e entregar resultado com cadência."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"/></head><body>
+
+<header class="nav"><div class="container nav-inner">
+<a class="brand" href="index.html" aria-label="IndeX"><span class="logo-dot"></span><span>IndeX</span></a>
+<nav class="menu" aria-label="Menu principal">
+<a href="index.html">Início</a><a href="cursos.html">Cursos</a><a href="mentorias.html">Mentorias</a>
+<a href="masterclass.html">Masterclass</a><a href="podcast.html">Podcast</a><a href="quem-somos.html">Quem Somos</a><a href="contato.html">Contato</a>
+</nav>
+<div class="cta-top"><a class="btn primary small" data-wa="Tenho interesse no curso Gestão Agile (Gestão de Projetos). Quero datas e inscrição.">Quero datas</a></div>
+</div></header>
+
+<section class="hero">
+<div class="container hero-grid">
+<div class="fade">
+<div class="kicker">Curso ao vivo • Método • Execução</div>
+<h1 class="h1">Gestão Agile (Gestão de Projetos)</h1>
+<p class="p lead">Pare de “tocar projeto” e comece a <strong>entregar resultado com cadência</strong>.</p>
+<div class="price">R$ 4.450,00</div>
+<div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px">
+<a class="btn primary" data-wa="Tenho interesse no curso Gestão Agile (Gestão de Projetos). Quero datas e inscrição.">Quero datas e inscrição no WhatsApp</a>
+<a class="btn" href="cursos.html">Voltar para Cursos</a>
+</div>
+<div class="badges"><span class="badge">Ao vivo com professores</span><span class="badge">Datas divulgadas no site</span></div>
+</div>
+
+<aside class="panel glow fade">
+<div class="kicker">Formato</div><div class="hr"></div>
+<ul class="list">
+<li>Ao vivo com professores</li>
+<li>Carga horária: X horas (placeholder)</li>
+<li>Materiais: templates + guias (placeholder)</li>
+<li>Certificado: sim (placeholder)</li>
+<li>Turmas e datas: Datas divulgadas no site</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section class="section compact"><div class="container">
+<div class="grid">
+<div class="col-6 card fade"><h3>Para quem é</h3>
+<ul class="list">
+<li>Gestores, engenheiros e analistas que precisam tirar projeto do PPT.</li>
+<li>Times que querem ritmo, dono e governança sem burocracia.</li>
+<li>Quem quer previsibilidade e entrega com indicador que faz sentido.</li>
+</ul></div>
+
+<div class="col-6 card fade"><h3>O que você vai aprender</h3>
+<ul class="list">
+<li>Objetivo, escopo e definição de pronto.</li>
+<li>Entregas semanais (sem plano fantasioso).</li>
+<li>Priorizar por impacto (Q/P/C).</li>
+<li>Ritos, papéis, cadência e checkpoints.</li>
+<li>Evitar “projeto zumbi”.</li>
+<li>Indicadores que puxam ação.</li>
+<li>Gestão de risco e bloqueios.</li>
+<li>Status que decide (comunicação executiva).</li>
+<li>Templates (placeholder).</li>
+<li>Sustentar resultado na operação.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="kicker">Benefícios e resultados</div><h2 class="h2">Execução consistente. Resultado mensurável.</h2>
+<div class="grid" style="margin-top:14px">
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Ritmo</h3><p>Entrega semanal, sem improviso.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Governança</h3><p>Simples, objetiva, sem burocracia.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Dono</h3><p>Responsável claro e checkpoints.</p></div>
+<div class="col-3 card fade" style="grid-column:span 3"><h3>Resultado</h3><p>Impacto real e sustentado.</p></div>
+</div>
+</div></section>
+
+<section class="section compact"><div class="container">
+<div class="panel soft fade">
+<div class="kicker">FAQ</div>
+<div class="grid" style="margin-top:10px">
+<div class="col-6 card"><h3>Preciso ser gestor?</h3><p>Não. Serve para quem executa e lidera entregas.</p></div>
+<div class="col-6 card"><h3>É só teoria?</h3><p>Não. Método aplicável com exemplos e templates.</p></div>
+<div class="col-6 card"><h3>Tem material?</h3><p>Sim (placeholder).</p></div>
+<div class="col-6 card"><h3>Como recebo datas?</h3><p>Pelo WhatsApp (CTA).</p></div>
+<div class="col-12 card"><h3>Pode ser corporativo?</h3><p>Sim. Individual ou corporativo.</p></div>
+</div>
+<div class="hr"></div>
+<a class="btn primary block" data-wa="Tenho interesse no curso Gestão Agile (Gestão de Projetos). Quero datas e inscrição.">Quero datas e inscrição no WhatsApp</a>
+</div>
+</div></section>
+
+<footer class="footer"><div class="container">
+<div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; align-items:center">
+<span class="small-muted">© <span id="year"></span> IndeX.</span>
+<span style="display:flex; gap:12px; flex-wrap:wrap">
+<a class="small-muted" href="termos.html">Termos</a><a class="small-muted" href="privacidade.html">Privacidade</a>
+</span>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+</div></footer>
+
+<script src="assets/app.js"></script>
+</body></html>
